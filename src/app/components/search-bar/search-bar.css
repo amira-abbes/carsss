@@ -1,0 +1,19 @@
+.header{
+  
+    padding: 50px;
+}
+input{
+
+color: yellow;
+border: green 1px solid; 
+}
+.auto-container{
+    margin: 20px ;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap ;
+
+}
+.card{
+    margin: 10px;
+    box-shadow:12px 12px 2px 1px rgba(0, 0, 255, 0.2);}
